@@ -181,11 +181,6 @@ Karena p-value (0,00022) < α (0,05), **H₀ ditolak**. Ada perbedaan yang signi
 ├── codeR_5_RB.Rmd
 ├── Dataset Tugas Besar ADS - Survei Kepuasan Sebelum Test.csv
 └── Dataset Tugas Besar ADS - Survei Kepuasan Setelah Test.csv
-```
-
-> Sesuaikan dengan susunan folder repo kamu. Jika file CSV dipindah ke folder `data/`, ubah path pada `read.csv()` di dalam `.Rmd`.
-
----
 
 ## 🚀 Cara Menjalankan
 
@@ -203,7 +198,7 @@ install.packages(c("e1071", "readxl", "rmarkdown"))
 
 ```bash
 git clone https://github.com/<username>/<nama-repo>.git
-cd <nama-repo>
+cd ADS_Kelompok5_RB_2026
 ```
 
 1. Buka `codeR_5_RB.Rmd` di RStudio.
