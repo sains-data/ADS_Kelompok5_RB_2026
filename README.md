@@ -1,7 +1,7 @@
 # ADS_5_RB
 # 📊 Analisis Efektivitas Tes terhadap Pemahaman Next.js
 
-Tugas Besar **ADS**: analisis statistik untuk mengukur apakah skor pemahaman responden terhadap **Next.js** meningkat secara signifikan setelah mengikuti tes, menggunakan **uji-t dua populasi berpasangan (paired t-test)** dengan bahasa **R**..
+Tugas Besar **ADS**: analisis statistik untuk mengukur apakah skor pemahaman responden terhadap **Next.js** meningkat secara signifikan setelah mengikuti tes, menggunakan **uji-t dua populasi berpasangan (paired t-test)** dengan bahasa **R**.
 
 ![R](https://img.shields.io/badge/R-4.x-276DC3?logo=r&logoColor=white)
 ![RMarkdown](https://img.shields.io/badge/R%20Markdown-analysis-blue)
